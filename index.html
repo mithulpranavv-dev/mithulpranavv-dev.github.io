@@ -837,7 +837,7 @@ html.film #intro button{cursor:pointer!important}
 #intro .x3{left:48%;bottom:20%}
 #intro .pg{position:absolute;left:14px;right:14px;bottom:14px;height:2px;background:currentColor;opacity:.2}
 #intro .pg s{position:absolute;inset:0;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:transform .4s;opacity:1}
-#intro .f-top{position:absolute;z-index:8;top:calc(14px + var(--safe-t));left:50%;transform:translateX(-50%);display:flex;gap:6px}
+#intro .f-top{position:absolute;z-index:10;top:calc(14px + var(--safe-t));left:50%;transform:translateX(-50%);display:flex;gap:6px}
 #intro .f-top button{white-space:nowrap;min-height:36px;padding:0 14px;border:0;border-radius:3px;background:#111118;color:#fff;font:700 10px/1 var(--font);letter-spacing:.12em;cursor:pointer}
 #intro .f-top button:hover{background:var(--ac)}
 #intro.lt .f-top button{background:#0a0a10}
@@ -866,14 +866,6 @@ html.film #intro button{cursor:pointer!important}
 #intro.s5 .f-sil{left:58%;height:86vh}
 #intro.s8 .f-sil{height:76vh}
 #intro .x{display:none}}
-/* phones & tablets: no blend-mode (some mobile browsers ignore it and the words turn the same colour as the background) —
-   words take the scene's own contrast colour, and the silhouette becomes a soft ghost so text always reads on top */
-@media (max-width:899px){
-#intro .im,#intro .nm,#intro .nlab,#intro .nmw small,#intro .lines,#intro .mcap,#intro .mpct,#intro .cap{mix-blend-mode:normal!important;color:var(--fg);text-shadow:0 0 14px var(--bg),0 0 2px var(--bg)}
-#intro .f-sil{transition:left .7s cubic-bezier(.7,0,.2,1),height .7s cubic-bezier(.7,0,.2,1),opacity .25s}
-#intro.s3 .f-sil,#intro.s5 .f-sil,#intro.s8 .f-sil{opacity:.3}
-#intro.s4 .f-sil{opacity:.9}
-}
 html.homein .subject{animation:homeSub 1.5s cubic-bezier(.2,.9,.2,1) both}
 html.homein .nav,html.homein header.nav,html.homein [class*="topbar"]{animation:homeTop .9s ease .25s both}
 html.homein .marquee{animation:homeBot 1s ease .5s both}
