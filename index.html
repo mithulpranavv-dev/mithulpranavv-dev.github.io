@@ -866,6 +866,21 @@ html.film #intro button{cursor:pointer!important}
 #intro.s5 .f-sil{left:58%;height:86vh}
 #intro.s8 .f-sil{height:76vh}
 #intro .x{display:none}}
+/* phones: slides 5 and 8 — words take the slide's own contrast colour and the silhouette softens behind them */
+@media (max-width:899px){
+#intro.s5 .lines,#intro.s8 .lines{mix-blend-mode:normal!important;color:var(--fg);text-shadow:0 0 14px var(--bg),0 0 2px var(--bg)}
+#intro.s5 .f-sil,#intro.s8 .f-sil{opacity:.3}
+}
+/* phone view, slides 5 and 8 only: solid black face on the light slide, solid white face on the dark one,
+   face up top and the words underneath so text never sits on the face */
+@media (max-width:899px){
+#intro .f-sil{transition:left .7s cubic-bezier(.7,0,.2,1),height .7s cubic-bezier(.7,0,.2,1),bottom .7s cubic-bezier(.7,0,.2,1),opacity .25s}
+#intro.s5 .f-sil,#intro.s8 .f-sil{opacity:1;left:50%;height:42vh;bottom:44vh}
+#intro.s8 .f-sil{filter:brightness(0) invert(1)}
+#intro.s5 .sc.s5,#intro.s8 .sc.s8{align-items:flex-end;padding-bottom:27vh}
+#intro.s5 .lines,#intro.s8 .lines{mix-blend-mode:normal!important;color:var(--fg);text-shadow:none}
+#intro.s8 .mcap,#intro.s8 .mpct,#intro.s8 .cap{mix-blend-mode:normal!important;color:var(--fg)}
+}
 html.homein .subject{animation:homeSub 1.5s cubic-bezier(.2,.9,.2,1) both}
 html.homein .nav,html.homein header.nav,html.homein [class*="topbar"]{animation:homeTop .9s ease .25s both}
 html.homein .marquee{animation:homeBot 1s ease .5s both}
